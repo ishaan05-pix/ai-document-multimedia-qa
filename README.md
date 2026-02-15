@@ -65,20 +65,20 @@ This project solves document and multimedia understanding workflows using Retrie
 ```text
 .
 +-- backend/
-¦   +-- app/
-¦   ¦   +-- api/
-¦   ¦   +-- db/
-¦   ¦   +-- models/
-¦   ¦   +-- schemas/
-¦   ¦   +-- services/
-¦   +-- tests/
-¦   +-- Dockerfile
-¦   +-- requirements.txt
-¦   +-- .env.example
+Â¦   +-- app/
+Â¦   Â¦   +-- api/
+Â¦   Â¦   +-- db/
+Â¦   Â¦   +-- models/
+Â¦   Â¦   +-- schemas/
+Â¦   Â¦   +-- services/
+Â¦   +-- tests/
+Â¦   +-- Dockerfile
+Â¦   +-- requirements.txt
+Â¦   +-- .env.example
 +-- frontend/
-¦   +-- src/
-¦   +-- Dockerfile
-¦   +-- package.json
+Â¦   +-- src/
+Â¦   +-- Dockerfile
+Â¦   +-- package.json
 +-- .github/workflows/ci.yml
 +-- docker-compose.yml
 +-- README.md
@@ -169,57 +169,3 @@ Pipeline jobs:
 - Backend tests with coverage
 - Frontend production build
 
-## 10. Assignment Requirement Mapping
-### Backend
-- Python backend (FastAPI): ?
-- LLM-powered chatbot: ?
-- ASR for audio/video (Whisper): ?
-- Persistent storage (PostgreSQL) + vector DB (Qdrant): ?
-- Automated testing with high coverage: ? (95%+)
-- Dockerfile: ?
-- CI/CD (GitHub Actions): ?
-
-### Frontend
-- React UI: ?
-- Upload interface: ?
-- Chat interface: ?
-- Summary display: ?
-- Timestamp results: ?
-- Play-from-timestamp button: ?
-
-### Infrastructure
-- Docker Compose multi-container setup: ?
-- Cloud deployment: Optional (not included in this local submission) ?
-
-### Bonus
-- Vector search: ? (Qdrant)
-- Redis integrated for infra baseline: ?
-- Multi-user auth/rate limiting/streaming: Not implemented in this version ?
-
-## 11. Demo Walkthrough Script (for submission video)
-1. Show architecture quickly (30-45 sec)
-2. Run app with Docker Compose
-3. Upload one PDF and one media file
-4. Ask 2-3 questions and show grounded answers
-5. Generate summary and show scrollable output
-6. Query topic timestamps and click `Play`
-7. Show test run + coverage
-8. Show CI workflow and passing checks
-
-## 12. Deliverables
-- GitHub Repository: `<add-your-repo-link>`
-- Demo Video URL (YouTube/Drive): `<add-your-video-link>`
-- API documentation: Swagger at `/docs`
-- Test coverage proof: terminal screenshot / CI logs
-
-## 13. Security & Notes
-- Never commit real API keys.
-- Keep `backend/.env` local only.
-- Rotate keys if exposed.
-- First Whisper transcription can be slow on CPU.
-
----
-If you want, I can also prepare:
-1. a one-page architecture diagram (PNG)
-2. a polished `REPORT.md` for recruiters/interviewers
-3. a 6-minute voiceover script for your demo video
